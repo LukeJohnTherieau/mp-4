@@ -1,5 +1,3 @@
-import type {TrainData} from "./TrainData.ts";
-
 export interface Station{
     address: string,
     at_street: string,
@@ -14,6 +12,4 @@ export interface Station{
     platform_name: string,
     vehicle_type: number,
     wheelchair_boarding: number,
-    distance: number,
-    trains:  Map<string, TrainData[]>
 }

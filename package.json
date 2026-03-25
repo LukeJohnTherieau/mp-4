@@ -10,9 +10,9 @@
   },
   "dependencies": {
     "leaflet": "^1.9.4",
-    "next": "16.2.1",
-    "react": "19.2.4",
-    "react-dom": "19.2.4",
+    "next": "^16.2.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
     "react-leaflet": "^5.0.0",
     "styled-components": "^6.3.12",
     "swr": "^2.4.1"
